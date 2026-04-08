@@ -71,6 +71,10 @@ def durga_chalisa():
 def hunuman_chalisa():
     return render_template('hunuman_chalisa.html')
 
+@app.route('/vindhyeshwari chalisa')
+def vindhyeshwari_chalisa():
+    return render_template('vindhyeshwari_chalisa.html')
+
 if __name__ == "__main__":
     #app.run(host='0.0.0.0',debug=True, port=5000)
     app.run(debug=True, port=5000)
