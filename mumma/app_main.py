@@ -75,6 +75,14 @@ def hunuman_chalisa():
 def vindhyeshwari_chalisa():
     return render_template('vindhyeshwari_chalisa.html')
 
+@app.route('/aarti shrimadbhagwadgeeta')
+def aarti_shrimadbhagwadgeeta():
+    return render_template('aarti_shrimadbhagwadgeeta.html')
+
+@app.route('/gayatri mahamantra')
+def gayatri_mahamantra():
+    return render_template('gayatri_mahamantra.html')
+
 if __name__ == "__main__":
     #app.run(host='0.0.0.0',debug=True, port=5000)
     app.run(debug=True, port=5000)
