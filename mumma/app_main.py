@@ -1,0 +1,88 @@
+#import schedule
+import time
+from datetime import datetime
+from flask import render_template_string, jsonify
+from flask import redirect
+from flask import Flask, request,url_for
+#from urllib.parse import quote,unquote
+from flask import render_template
+#from werkzeug.utils import url_
+
+app = Flask(__name__)
+
+
+@app.route('/')
+def index():
+    return render_template('index.html')
+
+@app.route('/ganesh aarti')
+def ganesh_aarti():
+    return render_template('ganesh_aarti.html')
+
+
+@app.route('/gayatri mata aarti')
+def gayatri_mata_aarti():
+    return render_template('gayatri_mata_aarti.html')
+
+
+@app.route('/laxmi aarti')
+def laxmi_aarti():
+    return render_template('laxmi_aarti.html')
+
+
+@app.route('/saraswati aarti')
+def saraswati_aarti():
+    return render_template('saraswati_aarti.html')
+
+
+@app.route('/ganga aarti')
+def ganga_aarti():
+    return render_template('ganga_aarti.html')
+
+
+@app.route('/kali mata aarti')
+def kali_mata_aarti():
+    return render_template('kali_mata_aarti.html')
+
+
+@app.route('/aarti santoshi mata')
+def aarti_santoshi_mata():
+    return render_template('aarti_santoshi_mata.html')
+
+
+@app.route('/maa amba aarti')
+def maa_amba_aarti():
+    return render_template('maa_amba_aarti.html')
+
+
+@app.route('/vaishno devi aarti')
+def vaishno_devi_aarti():
+    return render_template('vaishno_devi_aarti.html')
+
+@app.route('/durga aarti')
+def durga_aarti():
+    return render_template('durga_aarti.html')
+
+@app.route('/durga chalisa')
+def durga_chalisa():
+    return render_template('durga_chalisa.html')
+
+@app.route('/hunuman chalisa')
+def hunuman_chalisa():
+    return render_template('hunuman_chalisa.html')
+
+@app.route('/vindhyeshwari chalisa')
+def vindhyeshwari_chalisa():
+    return render_template('vindhyeshwari_chalisa.html')
+
+@app.route('/aarti shrimadbhagwadgeeta')
+def aarti_shrimadbhagwadgeeta():
+    return render_template('aarti_shrimadbhagwadgeeta.html')
+
+@app.route('/gayatri mahamantra')
+def gayatri_mahamantra():
+    return render_template('gayatri_mahamantra.html')
+
+if __name__ == "__main__":
+    #app.run(host='0.0.0.0',debug=True, port=5000)
+    app.run(debug=True, port=5000)
