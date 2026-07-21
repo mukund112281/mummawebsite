@@ -67,9 +67,9 @@ def durga_aarti():
 def durga_chalisa():
     return render_template('durga_chalisa.html')
 
-@app.route('/hunuman chalisa')
-def hunuman_chalisa():
-    return render_template('hunuman_chalisa.html')
+@app.route('/hanuman chalisa')
+def hanuman_chalisa():
+    return render_template('hanuman_chalisa.html')
 
 @app.route('/vindhyeshwari chalisa')
 def vindhyeshwari_chalisa():
@@ -83,6 +83,19 @@ def aarti_shrimadbhagwadgeeta():
 def gayatri_mahamantra():
     return render_template('gayatri_mahamantra.html')
 
+@app.route('/bajrang baan')
+def bajrang_baan():
+    return render_template('bajrang_baan.html')
+
+@app.route('/hanuman ashtak')
+def hanuman_ashtak():
+    return render_template('hanuman_ashtak.html')
+
+@app.route('/om jai jagdeesh hare')
+def om_jai_jagdeesh_hare():
+    return render_template('om_jai_jagdeesh_hare.html')
+
 if __name__ == "__main__":
-    #app.run(host='0.0.0.0',debug=True, port=5000)
-    app.run(debug=True, port=5000)
+    app.run(host='0.0.0.0',debug=True, port=5000)
+    #app.run(debug=True, port=5000)
+
