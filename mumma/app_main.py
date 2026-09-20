@@ -95,6 +95,15 @@ def hanuman_ashtak():
 def om_jai_jagdeesh_hare():
     return render_template('om_jai_jagdeesh_hare.html')
 
+@app.route('/shree hanuman vandan')
+def shree_hanuman_vandan():
+    return render_template('shree_hanuman_vandan.html')
+
+@app.route('/vishnu bhagwan ji ka dhyaan')
+def vishnu_bhagwan_ji_ka_dhyaan():
+    return render_template('vishnu_bhagwan_ji_ka_dhyaan.html')
+
+
 if __name__ == "__main__":
     app.run(host='0.0.0.0',debug=True, port=5000)
     #app.run(debug=True, port=5000)
