@@ -103,6 +103,10 @@ def shree_hanuman_vandan():
 def vishnu_bhagwan_ji_ka_dhyaan():
     return render_template('vishnu_bhagwan_ji_ka_dhyaan.html')
 
+@app.route('/maha mrityunjay mantra')
+def maha_mrityunjay_mantra():
+    return render_template('maha_mrityunjay_mantra.html')
+
 
 if __name__ == "__main__":
     app.run(host='0.0.0.0',debug=True, port=5000)
