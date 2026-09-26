@@ -107,6 +107,22 @@ def vishnu_bhagwan_ji_ka_dhyaan():
 def maha_mrityunjay_mantra():
     return render_template('maha_mrityunjay_mantra.html')
 
+@app.route('/aarti brihaspativaar ki')
+def aarti_brihaspativaar_ki():
+    return render_template('aarti_brihaspativaar_ki.html')
+
+@app.route('/aarti jai laxmi vishno')
+def aarti_jai_laxmi_vishno():
+    return render_template('aarti_jai_laxmi_vishno.html')
+
+@app.route('/aarti mangalvaar ki')
+def aarti_mangalvaar_ki():
+    return render_template('aarti_mangalvaar_ki.html')
+
+@app.route('/aarti shri kunjbihari ji ki')
+def aarti_shri_kunjbihari_ji_ki():
+    return render_template('aarti_shri_kunjbihari_ji_ki.html')
+
 
 if __name__ == "__main__":
     app.run(host='0.0.0.0',debug=True, port=5000)
