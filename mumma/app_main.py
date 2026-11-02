@@ -111,9 +111,9 @@ def maha_mrityunjay_mantra():
 def aarti_brihaspativaar_ki():
     return render_template('aarti_brihaspativaar_ki.html')
 
-@app.route('/aarti jai laxmi vishno')
-def aarti_jai_laxmi_vishno():
-    return render_template('aarti_jai_laxmi_vishno.html')
+@app.route('/aarti jai laxmi vishnu')
+def aarti_jai_laxmi_vishnu():
+    return render_template('aarti_jai_laxmi_vishnu.html')
 
 @app.route('/aarti mangalvaar ki')
 def aarti_mangalvaar_ki():
@@ -122,6 +122,10 @@ def aarti_mangalvaar_ki():
 @app.route('/aarti shri kunjbihari ji ki')
 def aarti_shri_kunjbihari_ji_ki():
     return render_template('aarti_shri_kunjbihari_ji_ki.html')
+
+@app.route('/aarti shri ramayan ki')
+def aarti_shri_ramayan_ki():
+    return render_template('aarti_shri_ramayan_ki.html')
 
 
 if __name__ == "__main__":
