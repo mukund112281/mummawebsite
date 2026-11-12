@@ -127,6 +127,26 @@ def aarti_shri_kunjbihari_ji_ki():
 def aarti_shri_ramayan_ki():
     return render_template('aarti_shri_ramayan_ki.html')
 
+@app.route('/aarti shri ranchandra ji ki')
+def aarti_shri_ranchandra_ji_ki():
+    return render_template('aarti_shri_ranchandra_ji_ki.html')
+
+@app.route('/aarti shri satyanarajan ji ki')
+def aarti_shri_satyanarajan_ji_ki():
+    return render_template('aarti_shri_satyanarajan_ji_ki.html')
+
+@app.route('/aarti shri shiv ji ki')
+def aarti_shri_shiv_ji_ki():
+    return render_template('aarti_shri_shiv_ji_ki.html')
+
+@app.route('/aarti somvaar ki')
+def aarti_somvaar_ki():
+    return render_template('aarti_somvaar_ki.html')
+
+@app.route('/shri krishna chalisa')
+def shri_krishna_chalisa():
+    return render_template('shri_krishna_chalisa.html')
+
 
 if __name__ == "__main__":
     app.run(host='0.0.0.0',debug=True, port=5000)
