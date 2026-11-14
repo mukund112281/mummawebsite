@@ -147,6 +147,22 @@ def aarti_somvaar_ki():
 def shri_krishna_chalisa():
     return render_template('shri_krishna_chalisa.html')
 
+@app.route('/hanuman maha mantra')
+def hanuman_maha_mantra():
+    return render_template('hanuman_maha_mantra.html')
+
+@app.route('/gita saar')
+def gita_saar():
+    return render_template('gita_saar.html')
+
+@app.route('/rudraashtak')
+def rudraashtak():
+    return render_template('rudraashtak.html')
+
+@app.route('/shiv stuti')
+def shiv_stuti():
+    return render_template('shiv_stuti.html')
+
 
 if __name__ == "__main__":
     app.run(host='0.0.0.0',debug=True, port=5000)
