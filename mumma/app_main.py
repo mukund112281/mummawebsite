@@ -163,6 +163,34 @@ def rudraashtak():
 def shiv_stuti():
     return render_template('shiv_stuti.html')
 
+@app.route('/aarti budhvaar')
+def aarti_budhvaar():
+    return render_template('aarti_budhvaar.html')
+
+@app.route('/aarti ravivaar')
+def aarti_ravivaar():
+    return render_template('aarti_ravivaar.html')
+
+@app.route('/aarti salasaar balaji')
+def aarti_salasaar_balaji():
+    return render_template('aarti_salasaar_balaji.html')
+
+@app.route('/aarti shanivaar')
+def aarti_shanivaar():
+    return render_template('aarti_shanivaar.html')
+
+@app.route('/aarti shri saibaba')
+def aarti_shri_saibaba():
+    return render_template('aarti_shri_saibaba.html')
+
+@app.route('/aarti shukravaar')
+def aarti_shukravaar():
+    return render_template('aarti_shukravaar.html')
+
+@app.route('/aarti vishwakarma')
+def aarti_vishwakarma():
+    return render_template('aarti_vishwakarma.html')
+
 
 if __name__ == "__main__":
     app.run(host='0.0.0.0',debug=True, port=5000)
