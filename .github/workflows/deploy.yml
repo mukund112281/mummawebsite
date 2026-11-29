@@ -2,7 +2,7 @@ name: Freeze and Deploy Flask to GitHub Pages
 
 on:
   push:
-    branches: ["main"]
+    branches: ["master"]
 
 permissions:
   contents: read
