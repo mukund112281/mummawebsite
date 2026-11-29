@@ -193,6 +193,7 @@ def aarti_vishwakarma():
 
 
 if __name__ == "__main__":
+    app.config["FREEZER_RELATIVE_URLS"] = True
     app.run(host='0.0.0.0',debug=True, port=5000)
     #app.run(debug=True, port=5000)
 
