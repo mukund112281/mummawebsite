@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mumma's website</title>
+<style>
+body {
+background-color: #f0f8ff; /* Light blue background */
+color: #333; /* Dark text color */
+font-family:  'Comic Sans MS'; /* Fun font */
+}
+h1 {
+color: #ff69b4; /* Pink color for the heading */
+text-align: center;
+}
+p {
+color: #4b0082; /* Indigo color for the paragraph */
+text-align: center;
+}
+img {
+width: 65%;
+display: block;
+margin: 20px auto;
+border: 1px solid #ff69b4; /* Pink border around the image */
+border-radius: 10px; /* Rounded corners for the image */
+}
+</style>
+</head>
+<body>
+<p><a href="/">home</a></p>
+<!--heading(pink)-->
+<h1>mumma's website</h1>
+
+
+
+<!--image linking-->
+<p><img src="/static/images/ganesh_aarti.jpg" alt="mumma's website"></p>
+
+
+
+
+
+</body>
+</html>
