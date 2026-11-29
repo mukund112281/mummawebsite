@@ -25,7 +25,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Freeze Flask app
-        run: python freeze.py
+        run: python mumma/freeze.py
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
@@ -33,7 +33,7 @@ jobs:
       - name: Upload build artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: "./build"
+          path: "./mumma/build"
 
       - name: Deploy to GitHub Pages
         id: deployment
