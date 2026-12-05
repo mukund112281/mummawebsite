@@ -25,7 +25,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Freeze Flask app
-        run: python mumma/freeze.py
+        run: python -m mumma.freeze
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

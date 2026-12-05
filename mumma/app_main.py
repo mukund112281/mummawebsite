@@ -1,12 +1,4 @@
-#import schedule
-import time
-from datetime import datetime
-from flask import render_template_string, jsonify
-from flask import redirect
-from flask import Flask, request,url_for
-#from urllib.parse import quote,unquote
-from flask import render_template
-#from werkzeug.utils import url_
+from flask import Flask, render_template
 
 app = Flask(__name__)
 app.config["FREEZER_RELATIVE_URLS"] = True
